@@ -1,0 +1,9 @@
+{
+  "socd_pairs": [
+    ["a", "d"],
+    ["left", "right"],
+    ["w", "s"],
+    ["up", "down"]
+  ],
+  "start_enabled": true
+}
